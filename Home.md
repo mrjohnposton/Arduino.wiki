@@ -12,4 +12,6 @@ As I learn to code better, I want to structure, comment, and make the flow as ea
 
 -How can I maximize collaboration with others (especially smarter than me) and to provoke their interest in projects.
 
+Ok... Here is my video (worst yt video yet) on the LCD Menu project  [LCD MENU](https://www.youtube.com/watch?v=x203tSMO6tU)
+
 - 
